@@ -173,10 +173,9 @@ select:focus {
   box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.16);
 }
 
-input[type="text"]::placeholder,
-input[type="number"]::placeholder,
+input::placeholder,
 textarea::placeholder {
-  color: var(--text-tertiary);
+  color: var(--text-secondary);
 }
 
 input[type="text"]:disabled,
