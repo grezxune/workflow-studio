@@ -213,7 +213,7 @@ box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
 - Border Radius: 6px
 - Padding: 12px
 - Focus: Border `#06B6D4`, subtle cyan glow ring
-- Placeholder: `#71717A` (Gray 500)
+- Placeholder: `--text-secondary`, at least 4.5:1 on the field
 
 ### Tabs
 - Container: `#0C0C0F` with 6px padding, 12px radius (pill container)

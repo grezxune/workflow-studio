@@ -3,6 +3,7 @@
 All notable changes to this project are documented in this file.
 
 ## Unreleased
+- Placeholder text in form fields is easier to read. It was a faded color, and now holds at least 4.5:1 on the field.
 
 ## 2026-11-18 (v1.6.4)
 - Fixed the Conditional action editor, which failed to open since v1.6.0. An unclosed comment in `editor-variables.ts` hid its four condition helpers from the runtime bundle.
